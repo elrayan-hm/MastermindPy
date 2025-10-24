@@ -20,3 +20,15 @@ git remote add origin https://github.com/elrayan-hm/MastermindPy.git
 git push -u origin main
 
 😢😢😢😢
+
+alors que voila mon compte sur vs code git :
+
+<img width="670" height="47" alt="image" src="https://github.com/user-attachments/assets/b47b34a9-03c1-4ee4-b1f7-21a7e1454973" />
+
+ressource d'aide :
+
+https://www.youtube.com/watch?v=fTWaQ0zbxf0
+https://stackoverflow.com/questions/68313071/mastermind-python-problem-for-correct-colour-and-correct-place-and-correct-colou
+https://www.geeksforgeeks.org/python/mastermind-game-using-python/
+
+
