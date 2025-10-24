@@ -1,0 +1,1 @@
+aide : https://stackoverflow.com/questions/68313071/mastermind-python-problem-for-correct-colour-and-correct-place-and-correct-colou

@@ -1,0 +1,57 @@
+C:\Users\PC\Downloads\AZ\Master>cd C:\Users\PC\Downloads\AZ\Master
+
+C:\Users\PC\Downloads\AZ\Master>git init
+Initialized empty Git repository in C:/Users/PC/Downloads/AZ/Master/.git/
+
+C:\Users\PC\Downloads\AZ\Master>git add master.py
+
+C:\Users\PC\Downloads\AZ\Master>git add .
+
+C:\Users\PC\Downloads\AZ\Master>git commit -m "Premier commit : ajout du script"
+[master (root-commit) 97f5068] Premier commit : ajout du script
+ 2 files changed, 49 insertions(+)
+ create mode 100644 README.md
+ create mode 100644 master.py
+
+C:\Users\PC\Downloads\AZ\Master>git remote add origin https://github.com/elrayan-hm/MastermindPy.git
+
+C:\Users\PC\Downloads\AZ\Master>git branch -M maingit push -u origin main
+usage: git branch [<options>] [-r | -a] [--merged] [--no-merged]
+
+C:\Users\PC\Downloads\AZ\Master>git remote add origin https://github.com/elrayan-hm/MastermindPy.gitgit branch -M maingit push -u origin main
+
+
+C:\Users\PC\Downloads\AZ\Master>git status
+On branch master
+nothing to commit, working tree clean
+
+C:\Users\PC\Downloads\AZ\Master>git remote -v
+origin  https://github.com/elrayan-hm/MastermindPy.git (fetch)
+origin  https://github.com/elrayan-hm/MastermindPy.git (push)
+
+C:\Users\PC\Downloads\AZ\Master>git branch
+* master
+
+C:\Users\PC\Downloads\AZ\Master>git push -u origin master
+
+
+git push -u origin master
+
+
+git remote set-url origin https://github.com/elrayan-hm/MastermindPy.git
+
+
+git push -u origin master
+
+
+
+/////
+
+echo "# MastermindPy" >> README.md
+git init
+git add README.md
+git commit -m "first commit"
+git branch -M main
+git remote add origin https://github.com/elrayan-hm/MastermindPy.git
+git push -u origin main
+
